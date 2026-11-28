@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "bases": [
+    "https://cdn.jsdelivr.net/gh/Galaxies-Reborn/launcher-media@6bcc3650c34acd0932b821bd51f1dcac01ec81ff/",
+    "https://raw.githubusercontent.com/Galaxies-Reborn/launcher-media/6bcc3650c34acd0932b821bd51f1dcac01ec81ff/"
+  ],
+  "files": [
+    {
+      "path": "panel/survivors-ground-boss.jpg",
+      "bytes": 122112,
+      "sha256": "2bc01856a72a0827d4b4c03ad51e490bdbb14f835bfe6af82219adaebc13062b"
+    },
+    {
+      "path": "panel/survivors-ground-boss.mp4",
+      "bytes": 6318694,
+      "sha256": "fbcd6f02a8daea018f4c5197bac96a4908621181d05f5a31590803e77b89c5b7"
+    },
+    {
+      "path": "panel/survivors-ground-swarm.jpg",
+      "bytes": 143204,
+      "sha256": "d5e241aeb9cd2af5feb05fb42ac518ff195702c72eb190f05aec5e3665c7a78a"
+    },
+    {
+      "path": "panel/survivors-ground-swarm.mp4",
+      "bytes": 7210520,
+      "sha256": "00b348b74636f3cfc8950ec88c68611bbf45efabd9b5662260be5503fa909174"
+    },
+    {
+      "path": "panel/survivors-space.jpg",
+      "bytes": 107645,
+      "sha256": "37f8ef45b54344bfddecdeafd65804bf49f720f257c3e1ba012e962f138e393d"
+    },
+    {
+      "path": "panel/survivors-space.mp4",
+      "bytes": 7281215,
+      "sha256": "465c285477296922830828b4c69721e377c27cea9f3c40d2a8b9d15924b72044"
+    },
+    {
+      "path": "panel/swg-corellia-coronet.jpg",
+      "bytes": 259445,
+      "sha256": "e66563fdc7ecc23865d098953d2530e0ff7a2699f48ebf47dcfa8bbe1d47d76c"
+    },
+    {
+      "path": "panel/swg-corellia-coronet.mp4",
+      "bytes": 5540223,
+      "sha256": "6c9231f4f7a1207e458761c442574e87ea04395d7b6c2660dd3c258320887f69"
+    },
+    {
+      "path": "panel/swg-corellia-rebel-hideout.jpg",
+      "bytes": 305245,
+      "sha256": "5f7a27adeb3942162088b653af06f1523c844a49b97d0792fb2eee292fd09ad8"
+    },
+    {
+      "path": "panel/swg-corellia-rebel-hideout.mp4",
+      "bytes": 6653859,
+      "sha256": "60793a258ebe2156b3f6d6ad9876c8e56a204fbc57f69f2b91e70b443ce107cf"
+    },
+    {
+      "path": "panel/swg-dantooine-jedi-temple.jpg",
+      "bytes": 312070,
+      "sha256": "3f97dc3ea8366d5c05a878b11095ac3296c7be4a26bdc4473be56d079df8bd0d"
+    },
+    {
+      "path": "panel/swg-dantooine-jedi-temple.mp4",
+      "bytes": 5720835,
+      "sha256": "7e168a97dc2c57f603d95e1a49b143f6afead1ff702133eb94162e6e276f0f90"
+    },
+    {
+      "path": "panel/swg-dathomir-nightsister-stronghold.jpg",
+      "bytes": 334767,
+      "sha256": "5cd537eaa5e7d21eadc5a66566a19152e336984c672a60765e5e9a96d3c3608b"
+    },
+    {
+      "path": "panel/swg-dathomir-nightsister-stronghold.mp4",
+      "bytes": 6249903,
+      "sha256": "ac00ee5288f90cff73dd90c1c6166d567e9bd1013d70980f2b4663f8ba0d1a97"
+    },
+    {
+      "path": "panel/swg-emperors-retreat.jpg",
+      "bytes": 189086,
+      "sha256": "a9c5374d73f5d8757f09c9ab019ffc45332f6341bc810772237ca2e6d1193961"
+    },
+    {
+      "path": "panel/swg-emperors-retreat.mp4",
+      "bytes": 5186418,
+      "sha256": "7d1890b9575ab46d11a84774c9d407d786277b010aa80a5a7217627d80bac585"
+    },
+    {
+      "path": "panel/swg-gungan-sacred-place.jpg",
+      "bytes": 271320,
+      "sha256": "47417b26887ac55b89a8d1f68e1d37d8ec3ce0dd785c2c0d6802baf97494bd91"
+    },
+    {
+      "path": "panel/swg-gungan-sacred-place.mp4",
+      "bytes": 5708017,
+      "sha256": "e8e216ed296dcc4941d9e7da15995c3a40bbc08c7f42c26a81465986b6bfa79b"
+    },
+    {
+      "path": "panel/swg-lake-retreat.jpg",
+      "bytes": 163716,
+      "sha256": "13d7ca283fd8ea421142cf0d734ddee5b2ac4af4d474c2db75fc86c018d2be09"
+    },
+    {
+      "path": "panel/swg-lake-retreat.mp4",
+      "bytes": 4389673,
+      "sha256": "7284e9e4e7d4220b54141a4ce94a6435dba4a4a32c94068cd101a7beeac66dc7"
+    },
+    {
+      "path": "panel/swg-lok-nym-stronghold.jpg",
+      "bytes": 159031,
+      "sha256": "9eaf7f32c788aeb2df2798951566b5c068c3c769a89e5a714e584dd8fc7b3e35"
+    },
+    {
+      "path": "panel/swg-lok-nym-stronghold.mp4",
+      "bytes": 3256146,
+      "sha256": "ca47be99e327ef9e54ce5f8e69e8909c04188672a3be66d31c1315badfa02ed3"
+    },
+    {
+      "path": "panel/swg-rori-restuss.jpg",
+      "bytes": 300052,
+      "sha256": "e68c3ce7f953b9a7f76af4e8127f013eb062ce275eb4fbaf78c9acc537149349"
+    },
+    {
+      "path": "panel/swg-rori-restuss.mp4",
+      "bytes": 5850458,
+      "sha256": "50a3df1dc5ffb34e82ee42d1fe24d7fd3a1da498811f55f0a96bea4966a2524e"
+    },
+    {
+      "path": "panel/swg-tatooine-fort-tusken.jpg",
+      "bytes": 150920,
+      "sha256": "6f38202b3583cd7d3fe9472c292bb30669918bc49ac6c3cd9c2cda5a14f1402c"
+    },
+    {
+      "path": "panel/swg-tatooine-fort-tusken.mp4",
+      "bytes": 3175971,
+      "sha256": "b7b9dd42c54041e0ae7b19108dc6dca3d5088b2a3b34effedb67e2439c8dd9fc"
+    },
+    {
+      "path": "panel/swg-tatooine-krayt-skeleton.jpg",
+      "bytes": 260955,
+      "sha256": "c92a7d6fdacdd9a22164d84c2276ee79fa0114aa45079b913f82de6884353413"
+    },
+    {
+      "path": "panel/swg-tatooine-krayt-skeleton.mp4",
+      "bytes": 6406550,
+      "sha256": "9c9c1a210bee27feecb73af9c77af444835ad7cd6db1136ac10a803e01251093"
+    },
+    {
+      "path": "panel/swg-tatooine-mos-eisley.jpg",
+      "bytes": 234413,
+      "sha256": "84900c72ed4a4695cb826611cc07c417214e4869204cd5f5926af28fbcf5c7b0"
+    },
+    {
+      "path": "panel/swg-tatooine-mos-eisley.mp4",
+      "bytes": 5085854,
+      "sha256": "f7f3b05c5fe0b5b7cdf41e9c0774122731ea17a9e881c7c3bdffd767b56f4869"
+    },
+    {
+      "path": "panel/swg-theed.jpg",
+      "bytes": 96696,
+      "sha256": "15e976258811e613af1ff68ce0ef3c1985f83b310a829cd63fdc6fb2a8052a7d"
+    },
+    {
+      "path": "panel/swg-theed.mp4",
+      "bytes": 2891686,
+      "sha256": "42ab810fe019d9e1744fac910df3fc6176362af641c951584f7322251b271c67"
+    },
+    {
+      "path": "panel/tcg-season0-1-announce.jpg",
+      "bytes": 96011,
+      "sha256": "e8e35b4d5b947e6c746edfd454da02047234d5a97fd556d6488c1f5bc5e2a952"
+    },
+    {
+      "path": "panel/tcg-season0-1-announce.mp4",
+      "bytes": 1511341,
+      "sha256": "90c4a3396f09fff53d6413dd6b2e49e53c74c61578fa70f480c6f987bc457182"
+    },
+    {
+      "path": "panel/tcg-season0-2-cards.jpg",
+      "bytes": 136106,
+      "sha256": "7df354bcf364f8b30c05c7a03de0519550cd85e4f8ccda1972f86bb5c6c5ebcd"
+    },
+    {
+      "path": "panel/tcg-season0-2-cards.mp4",
+      "bytes": 4758483,
+      "sha256": "f6ab61aed2648ae44b13249ea2ce756d78747c2c8b1c14797f6886d64c7f40e7"
+    },
+    {
+      "path": "panel/tcg-season0-3-comic.jpg",
+      "bytes": 100965,
+      "sha256": "8c1d11125708b617d5d1f2523f79193a684ec17986010d456e3c65fd50c7f071"
+    },
+    {
+      "path": "panel/tcg-season0-3-comic.mp4",
+      "bytes": 3170462,
+      "sha256": "2d24701900cae64649deac91abc7803197e4e42ad21ae0c3f337ef0f539ab13c"
+    },
+    {
+      "path": "audio/starfall.mp3",
+      "bytes": 2842330,
+      "sha256": "021d71e8c3ab129e50108c7189effa19ec07480e39aa7f217532d7c4eb00e12f"
+    },
+    {
+      "path": "audio/starfell.mp3",
+      "bytes": 3098539,
+      "sha256": "e0bbcbb03b5cbae13daae6e2901b73fb1723ccbf1114a11755f93c52cdd8ea3b"
+    }
+  ]
+}
