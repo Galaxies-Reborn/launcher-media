@@ -2,7 +2,7 @@
 
 The panel videos, posters and music that the [Galaxies Reborn launcher](https://github.com/Galaxies-Reborn/galaxies-reborn-launcher-releases) downloads after it is installed. Keeping them here keeps the installer at about 2 MB.
 
-- `panel/<game>-<scene>.mp4` is one panel shot. `<game>` is `tcg`, `survivors` or `swg`. Each shot has a `.jpg` poster of the same name. Shots are 1772 × 524 H.264 without audio.
+- `panel/<game>-<scene>.mp4` is one panel shot. `<game>` is `tcg`, `survivors`, `arena` or `swg`. Each shot has a `.jpg` poster of the same name. Shots are 1772 × 524 H.264 without audio.
 - `audio/*.mp3` is the launcher's music playlist, played in name order.
 - `media.json` lists every file with its size and SHA-256, and the places to download it from. Each file is pinned to the commit that holds it: [jsDelivr](https://www.jsdelivr.com/) first, then `raw.githubusercontent.com`.
 
