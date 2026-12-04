@@ -1,10 +1,40 @@
 {
   "schema": 1,
   "bases": [
-    "https://cdn.jsdelivr.net/gh/Galaxies-Reborn/launcher-media@6bcc3650c34acd0932b821bd51f1dcac01ec81ff/",
-    "https://raw.githubusercontent.com/Galaxies-Reborn/launcher-media/6bcc3650c34acd0932b821bd51f1dcac01ec81ff/"
+    "https://cdn.jsdelivr.net/gh/Galaxies-Reborn/launcher-media@777f8fcba3c6d9805acb686898468d026f828f95/",
+    "https://raw.githubusercontent.com/Galaxies-Reborn/launcher-media/777f8fcba3c6d9805acb686898468d026f828f95/"
   ],
   "files": [
+    {
+      "path": "panel/arena-bar-duel.jpg",
+      "bytes": 56864,
+      "sha256": "78683df807e12aa1d6964d58a0e7028b13860f480cfd4d88db230e0cbcd936af"
+    },
+    {
+      "path": "panel/arena-bar-duel.mp4",
+      "bytes": 6729016,
+      "sha256": "64307aae285e7058ecde621cf2aa69b5100d0c5b53862c92bda7f08072887e4e"
+    },
+    {
+      "path": "panel/arena-crossfire.jpg",
+      "bytes": 55778,
+      "sha256": "53d4ed94cef9ebf24b8b16d06fb3991f4940bd6d42f4d728c1ceba4a56f519f1"
+    },
+    {
+      "path": "panel/arena-crossfire.mp4",
+      "bytes": 4252653,
+      "sha256": "356d00ab7db0ff7634b6df26fc9a9de98d0387ed6be5549995b04a6d37f63f45"
+    },
+    {
+      "path": "panel/arena-trooper-duel.jpg",
+      "bytes": 55179,
+      "sha256": "2fd76a15c8fc9fe239bd278a45ac4a6e6a92ce495ad42615be02cc625f17d09a"
+    },
+    {
+      "path": "panel/arena-trooper-duel.mp4",
+      "bytes": 6041189,
+      "sha256": "ba67df7646d8f1531345ececdc047f1d6740e352ad3d8af4a58f7597c7789163"
+    },
     {
       "path": "panel/survivors-ground-boss.jpg",
       "bytes": 122112,
